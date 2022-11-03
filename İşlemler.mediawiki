@@ -1,0 +1,9 @@
+Pythonda da diğer programlarda olduğu gibi işlemler kullanılır. Öncelikle klasik dört işlem için:
+
++ - / *
+
+kullanılır. Çarpma ve bölme , toplama ve çıkarmaya göre önceliklidir. Öncelik vermek istediğimiz bölümü ( ) içine alabiliriz.
+
+% mod bulma yani a % b dersek a nın b ye bölümünden kalanını verir.
+
+// ise tam bölmeye yarar. Bazen tam bölüm gerekli olabilir programlarda.
