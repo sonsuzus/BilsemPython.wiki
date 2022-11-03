@@ -1,0 +1,1 @@
+Kullanılan işlemler ve özellikleri
